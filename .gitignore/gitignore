@@ -1,0 +1,18 @@
+# Data
+data/raw/ml-100k/
+data/processed/
+
+# Environments
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+

@@ -93,48 +93,24 @@ Run the following commands in your terminal:
 
 ---
 
-### 2️⃣ Create and Activate a Virtual Environment
-Create a virtual environment to keep dependencies isolated:
+### 2️⃣ Install dependencies
+pip install -r requirements.txt
 
-    python -m venv .venv
 
-Activate the environment:
 
-**Windows**
+### 3️⃣ Download the MovieLens 100K dataset
+Download from: https://grouplens.org/datasets/movielens/100k/
 
-    .venv\Scripts\activate
-
-**macOS / Linux**
-
-    source .venv/bin/activate
+Unzip into: data/raw/ml-100k/
 
 ---
 
-### 3️⃣ Install Project Dependencies
-Install all required Python libraries using the requirements file:
-
-    pip install -r requirements.txt
-
----
-
-### 4️⃣ Download and Place the Dataset
-Download the **MovieLens 100K** dataset from GroupLens and extract it to:
-
-    data/raw/ml-100k/
-
-After extraction, the folder should contain files such as:
-- `u.data`
-- `u.item`
-- `u.user`
-
----
-
-### 5️⃣ Run the Notebooks
+### 4️⃣ Run the notebooks in order
 Open and run the notebooks **in order**, executing cells **top to bottom** after restarting the kernel:
-
 1. `01_eda_and_baseline.ipynb`
 2. `02_collaborative_filtering.ipynb`
 3. `03_matrix_factorization.ipynb`
+
 
 ---
 

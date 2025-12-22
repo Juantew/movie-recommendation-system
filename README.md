@@ -9,7 +9,7 @@
 - **Matrix Factorization (SGD):** learned latent user/item factors for improved personalization  
 - **Top-N Recommendations:** produces ranked movie lists tailored to individual users
 
-This project implements a complete, end-to-end **movie recommendation system** using the **MovieLens 100K dataset**, progressing from simple baselines to more advanced collaborative filtering techniques.
+This project demonstrates the full lifecycle of a recommender system, including data ingestion, exploratory analysis, baseline modeling, similarity-based collaborative filtering, and matrix factorization optimized with stochastic gradient descent.
 
 The goal of this project is to demonstrate:
 - Practical recommender system design

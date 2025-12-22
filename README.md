@@ -1,6 +1,13 @@
 # 🎬 Movie Recommendation System (MovieLens 100K)
 
 ## 📌 Project Overview
+## Results
+
+- **Baseline (Global Mean) RMSE:** ~1.05  
+- **User-Based Collaborative Filtering RMSE:** ~0.99  
+- **Item-Based Collaborative Filtering RMSE:** ~0.96  
+- **Matrix Factorization (SGD):** learned latent user/item factors for improved personalization  
+- **Top-N Recommendations:** produces ranked movie lists tailored to individual users
 
 This project implements a complete, end-to-end **movie recommendation system** using the **MovieLens 100K dataset**, progressing from simple baselines to more advanced collaborative filtering techniques.
 
